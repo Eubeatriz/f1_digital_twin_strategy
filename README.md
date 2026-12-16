@@ -1,4 +1,4 @@
-# 🏎️ Previsão de Ritmo e Comparação de Estratégias de Pit Stop na Fórmula 1
+# 🏎️ Digital Twin Integrado a um Sistema de Recomendação Inteligente para Estratégias de Corrida na Fórmula 1
 
 > **Trabalho de Conclusão de Curso (TCC) — Squad 35** · *Digital Twin Integrado a um Sistema de Recomendação Inteligente para Estratégias de Corrida na Fórmula 1*
 >
