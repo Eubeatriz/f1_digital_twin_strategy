@@ -1,0 +1,95 @@
+name: "Bug"
+description: "Reportar um bug / defeito"
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: input
+    id: bug_id
+    attributes:
+      label: "ID do Bug"
+      description: "Formato: BUG-MOD-001"
+      placeholder: "BUG-AUTH-001"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severidade
+    attributes:
+      label: "Severidade"
+      options:
+        - Critica - Sistema inoperante
+        - Alta - Funcionalidade principal comprometida
+        - Media - Funcionalidade secundaria comprometida
+        - Baixa - Problema cosmetico ou menor
+    validations:
+      required: true
+
+  - type: dropdown
+    id: ambiente
+    attributes:
+      label: "Ambiente"
+      options:
+        - DEV
+        - HOM
+        - Producao
+    validations:
+      required: true
+
+  - type: textarea
+    id: descricao
+    attributes:
+      label: "Descricao do Bug"
+      description: "Descreva o problema encontrado"
+    validations:
+      required: true
+
+  - type: textarea
+    id: passos_reproducao
+    attributes:
+      label: "Passos para Reproducao"
+      description: "Liste os passos para reproduzir o bug"
+      value: |
+        1. Ir para '...'
+        2. Clicar em '...'
+        3. Preencher '...'
+        4. Observar o erro
+    validations:
+      required: true
+
+  - type: textarea
+    id: comportamento_esperado
+    attributes:
+      label: "Comportamento Esperado"
+      description: "O que deveria acontecer?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: comportamento_atual
+    attributes:
+      label: "Comportamento Atual"
+      description: "O que esta acontecendo de fato?"
+    validations:
+      required: true
+
+  - type: input
+    id: feature_ref
+    attributes:
+      label: "Feature Relacionada"
+      placeholder: "FT001"
+
+  - type: textarea
+    id: evidencias
+    attributes:
+      label: "Evidencias"
+      description: "Screenshots, logs, mensagens de erro"
+
+  - type: dropdown
+    id: sprint
+    attributes:
+      label: "Sprint de Correcao"
+      options:
+        - Sprint 1 (Setembro)
+        - Sprint 2 (Outubro)
+        - Sprint 3 (Novembro)
+        - Sprint 4 (Dezembro)

@@ -1,0 +1,18 @@
+# Ambientes e configurações locais
+.idea/
+.venv/
+.env
+.env.*
+!.env.example
+!.env.*.example
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Saídas locais da coleta FastF1
+/src/fastf1_data/cache/
+/src/fastf1_data/data/extraction/race/raw_detailed/

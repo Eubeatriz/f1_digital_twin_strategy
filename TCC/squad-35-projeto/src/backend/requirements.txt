@@ -1,0 +1,16 @@
+# Ambiente de inferência do notebook (Python 3.12).
+catboost==1.2.10
+joblib==1.6.0
+lightgbm==4.6.0
+matplotlib==3.10.0
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.16.3
+threadpoolctl==3.7.0
+xgboost-cpu==3.4.1; sys_platform == "linux" and platform_machine == "x86_64"
+xgboost==3.4.1; sys_platform != "linux" or platform_machine != "x86_64"
+
+fastapi==0.136.1
+pydantic==2.14.1
+uvicorn==0.44.0

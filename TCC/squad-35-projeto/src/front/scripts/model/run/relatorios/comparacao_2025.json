@@ -1,0 +1,2062 @@
+{
+  "protocol": {
+    "pace_and_pit_fit_years": [
+      2022,
+      2023,
+      2024
+    ],
+    "selection": {
+      "year": 2024,
+      "rounds": [
+        1,
+        12
+      ]
+    },
+    "calibration": {
+      "year": 2024,
+      "rounds": [
+        13,
+        24
+      ]
+    },
+    "comparison_year": 2025,
+    "refit_with_comparison_data": false,
+    "evaluation_status": "retrospective_previously_consulted_not_untouched"
+  },
+  "cohort": "race_winners_only",
+  "winner_manifest": [
+    {
+      "Year": 2025,
+      "RoundNumber": 1,
+      "DriverNumber": "4",
+      "winner_driver": "NOR",
+      "winner_name": "Lando Norris",
+      "winner_team": "McLaren",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Melbourne",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 2,
+      "DriverNumber": "81",
+      "winner_driver": "PIA",
+      "winner_name": "Oscar Piastri",
+      "winner_team": "McLaren",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Shanghai",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 3,
+      "DriverNumber": "1",
+      "winner_driver": "VER",
+      "winner_name": "Max Verstappen",
+      "winner_team": "Red Bull Racing",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Suzuka",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 4,
+      "DriverNumber": "81",
+      "winner_driver": "PIA",
+      "winner_name": "Oscar Piastri",
+      "winner_team": "McLaren",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Sakhir",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 5,
+      "DriverNumber": "81",
+      "winner_driver": "PIA",
+      "winner_name": "Oscar Piastri",
+      "winner_team": "McLaren",
+      "grid_position": 2.0,
+      "final_position": 1,
+      "circuit_dir": "Jeddah",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 6,
+      "DriverNumber": "81",
+      "winner_driver": "PIA",
+      "winner_name": "Oscar Piastri",
+      "winner_team": "McLaren",
+      "grid_position": 4.0,
+      "final_position": 1,
+      "circuit_dir": "Miami_Gardens",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 7,
+      "DriverNumber": "1",
+      "winner_driver": "VER",
+      "winner_name": "Max Verstappen",
+      "winner_team": "Red Bull Racing",
+      "grid_position": 2.0,
+      "final_position": 1,
+      "circuit_dir": "Imola",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 8,
+      "DriverNumber": "4",
+      "winner_driver": "NOR",
+      "winner_name": "Lando Norris",
+      "winner_team": "McLaren",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Monaco",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 9,
+      "DriverNumber": "81",
+      "winner_driver": "PIA",
+      "winner_name": "Oscar Piastri",
+      "winner_team": "McLaren",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Barcelona",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 10,
+      "DriverNumber": "63",
+      "winner_driver": "RUS",
+      "winner_name": "George Russell",
+      "winner_team": "Mercedes",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Montréal",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 11,
+      "DriverNumber": "4",
+      "winner_driver": "NOR",
+      "winner_name": "Lando Norris",
+      "winner_team": "McLaren",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Spielberg",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 12,
+      "DriverNumber": "4",
+      "winner_driver": "NOR",
+      "winner_name": "Lando Norris",
+      "winner_team": "McLaren",
+      "grid_position": 3.0,
+      "final_position": 1,
+      "circuit_dir": "Silverstone",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 13,
+      "DriverNumber": "81",
+      "winner_driver": "PIA",
+      "winner_name": "Oscar Piastri",
+      "winner_team": "McLaren",
+      "grid_position": 2.0,
+      "final_position": 1,
+      "circuit_dir": "Spa-Francorchamps",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 14,
+      "DriverNumber": "4",
+      "winner_driver": "NOR",
+      "winner_name": "Lando Norris",
+      "winner_team": "McLaren",
+      "grid_position": 3.0,
+      "final_position": 1,
+      "circuit_dir": "Budapest",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 15,
+      "DriverNumber": "81",
+      "winner_driver": "PIA",
+      "winner_name": "Oscar Piastri",
+      "winner_team": "McLaren",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Zandvoort",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 16,
+      "DriverNumber": "1",
+      "winner_driver": "VER",
+      "winner_name": "Max Verstappen",
+      "winner_team": "Red Bull Racing",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Monza",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 17,
+      "DriverNumber": "1",
+      "winner_driver": "VER",
+      "winner_name": "Max Verstappen",
+      "winner_team": "Red Bull Racing",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Baku",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 18,
+      "DriverNumber": "63",
+      "winner_driver": "RUS",
+      "winner_name": "George Russell",
+      "winner_team": "Mercedes",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Marina_Bay",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 19,
+      "DriverNumber": "1",
+      "winner_driver": "VER",
+      "winner_name": "Max Verstappen",
+      "winner_team": "Red Bull Racing",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Austin",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 20,
+      "DriverNumber": "4",
+      "winner_driver": "NOR",
+      "winner_name": "Lando Norris",
+      "winner_team": "McLaren",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Mexico_City",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 21,
+      "DriverNumber": "4",
+      "winner_driver": "NOR",
+      "winner_name": "Lando Norris",
+      "winner_team": "McLaren",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "São_Paulo",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 22,
+      "DriverNumber": "1",
+      "winner_driver": "VER",
+      "winner_name": "Max Verstappen",
+      "winner_team": "Red Bull Racing",
+      "grid_position": 2.0,
+      "final_position": 1,
+      "circuit_dir": "Las_Vegas",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 23,
+      "DriverNumber": "1",
+      "winner_driver": "VER",
+      "winner_name": "Max Verstappen",
+      "winner_team": "Red Bull Racing",
+      "grid_position": 3.0,
+      "final_position": 1,
+      "circuit_dir": "Lusail",
+      "selection": "final_classification_evaluation_only"
+    },
+    {
+      "Year": 2025,
+      "RoundNumber": 24,
+      "DriverNumber": "1",
+      "winner_driver": "VER",
+      "winner_name": "Max Verstappen",
+      "winner_team": "Red Bull Racing",
+      "grid_position": 1.0,
+      "final_position": 1,
+      "circuit_dir": "Yas_Island",
+      "selection": "final_classification_evaluation_only"
+    }
+  ],
+  "pace": {
+    "metrics": [
+      {
+        "method": "model",
+        "n": 9030,
+        "mae_s": 0.45523470836673263,
+        "rmse_s": 0.6789619811854943
+      },
+      {
+        "method": "persistence",
+        "n": 9030,
+        "mae_s": 0.5222798401397228,
+        "rmse_s": 0.7512113540666424
+      }
+    ],
+    "bootstrap_by_gp": {
+      "n_races": 24,
+      "mae_diff_s": -0.0670451317729902,
+      "ci95": [
+        -0.1584804371276764,
+        0.03542947280051389
+      ],
+      "races_model_wins": 17,
+      "races_model_loses": 7,
+      "B": 1000
+    },
+    "by_circuit": [
+      {
+        "Circuit": "Austin",
+        "method": "model",
+        "n": 374,
+        "mae_s": 0.31489824646473297,
+        "rmse_s": 0.39786814759173444
+      },
+      {
+        "Circuit": "Austin",
+        "method": "persistence",
+        "n": 374,
+        "mae_s": 0.5556984300388192,
+        "rmse_s": 0.692720997644532
+      },
+      {
+        "Circuit": "Baku",
+        "method": "model",
+        "n": 240,
+        "mae_s": 0.6219656500201861,
+        "rmse_s": 0.880492653123026
+      },
+      {
+        "Circuit": "Baku",
+        "method": "persistence",
+        "n": 240,
+        "mae_s": 0.31545353604587356,
+        "rmse_s": 0.5259339799641717
+      },
+      {
+        "Circuit": "Barcelona",
+        "method": "model",
+        "n": 402,
+        "mae_s": 0.399646083637403,
+        "rmse_s": 0.4964440850384551
+      },
+      {
+        "Circuit": "Barcelona",
+        "method": "persistence",
+        "n": 402,
+        "mae_s": 0.5837986310682625,
+        "rmse_s": 0.7291305570731458
+      },
+      {
+        "Circuit": "Budapest",
+        "method": "model",
+        "n": 641,
+        "mae_s": 0.4153177467906344,
+        "rmse_s": 0.536661068867103
+      },
+      {
+        "Circuit": "Budapest",
+        "method": "persistence",
+        "n": 641,
+        "mae_s": 0.4389827290917717,
+        "rmse_s": 0.5607272478128901
+      },
+      {
+        "Circuit": "Imola",
+        "method": "model",
+        "n": 381,
+        "mae_s": 0.25328735979723865,
+        "rmse_s": 0.3225484442829675
+      },
+      {
+        "Circuit": "Imola",
+        "method": "persistence",
+        "n": 381,
+        "mae_s": 0.420664405731336,
+        "rmse_s": 0.5151855273122059
+      },
+      {
+        "Circuit": "Jeddah",
+        "method": "model",
+        "n": 386,
+        "mae_s": 0.3674946788329656,
+        "rmse_s": 0.48499888347788356
+      },
+      {
+        "Circuit": "Jeddah",
+        "method": "persistence",
+        "n": 386,
+        "mae_s": 0.468471687638786,
+        "rmse_s": 0.5720460756673098
+      },
+      {
+        "Circuit": "Las Vegas",
+        "method": "model",
+        "n": 293,
+        "mae_s": 0.29630397191645436,
+        "rmse_s": 0.3715468565119842
+      },
+      {
+        "Circuit": "Las Vegas",
+        "method": "persistence",
+        "n": 293,
+        "mae_s": 0.2508983494266376,
+        "rmse_s": 0.30844698561791356
+      },
+      {
+        "Circuit": "Lusail",
+        "method": "model",
+        "n": 391,
+        "mae_s": 0.46959300034080964,
+        "rmse_s": 0.6764507891513958
+      },
+      {
+        "Circuit": "Lusail",
+        "method": "persistence",
+        "n": 391,
+        "mae_s": 0.382396329260139,
+        "rmse_s": 0.5233629972891527
+      },
+      {
+        "Circuit": "Marina Bay",
+        "method": "model",
+        "n": 388,
+        "mae_s": 0.41936121808771354,
+        "rmse_s": 0.5887513675578889
+      },
+      {
+        "Circuit": "Marina Bay",
+        "method": "persistence",
+        "n": 388,
+        "mae_s": 0.6751876670484913,
+        "rmse_s": 0.8465393089014946
+      },
+      {
+        "Circuit": "Melbourne",
+        "method": "model",
+        "n": 252,
+        "mae_s": 0.9539549518056404,
+        "rmse_s": 1.2525027252667038
+      },
+      {
+        "Circuit": "Melbourne",
+        "method": "persistence",
+        "n": 252,
+        "mae_s": 1.5689364568108417,
+        "rmse_s": 2.106319731172773
+      },
+      {
+        "Circuit": "Mexico City",
+        "method": "model",
+        "n": 590,
+        "mae_s": 0.31412015869045373,
+        "rmse_s": 0.4030292983984852
+      },
+      {
+        "Circuit": "Mexico City",
+        "method": "persistence",
+        "n": 590,
+        "mae_s": 0.573691906064005,
+        "rmse_s": 0.7229231389811969
+      },
+      {
+        "Circuit": "Miami",
+        "method": "model",
+        "n": 204,
+        "mae_s": 0.34823490570921556,
+        "rmse_s": 0.44892435212765747
+      },
+      {
+        "Circuit": "Miami",
+        "method": "persistence",
+        "n": 204,
+        "mae_s": 0.5505993455074344,
+        "rmse_s": 0.6585467709380545
+      },
+      {
+        "Circuit": "Monaco",
+        "method": "model",
+        "n": 450,
+        "mae_s": 0.7298655479494043,
+        "rmse_s": 0.9998759922452017
+      },
+      {
+        "Circuit": "Monaco",
+        "method": "persistence",
+        "n": 450,
+        "mae_s": 0.9083903174603165,
+        "rmse_s": 1.1858033890550024
+      },
+      {
+        "Circuit": "Montréal",
+        "method": "model",
+        "n": 432,
+        "mae_s": 0.3307431501948637,
+        "rmse_s": 0.42951309583882746
+      },
+      {
+        "Circuit": "Montréal",
+        "method": "persistence",
+        "n": 432,
+        "mae_s": 0.33116139458384464,
+        "rmse_s": 0.403202315857855
+      },
+      {
+        "Circuit": "Monza",
+        "method": "model",
+        "n": 418,
+        "mae_s": 0.2613169290975313,
+        "rmse_s": 0.3764490704409949
+      },
+      {
+        "Circuit": "Monza",
+        "method": "persistence",
+        "n": 418,
+        "mae_s": 0.3183189467174448,
+        "rmse_s": 0.4283586449582132
+      },
+      {
+        "Circuit": "Sakhir",
+        "method": "model",
+        "n": 298,
+        "mae_s": 0.33036909466639436,
+        "rmse_s": 0.4294344371177361
+      },
+      {
+        "Circuit": "Sakhir",
+        "method": "persistence",
+        "n": 298,
+        "mae_s": 0.6575811260288134,
+        "rmse_s": 0.8230860202479958
+      },
+      {
+        "Circuit": "Shanghai",
+        "method": "model",
+        "n": 453,
+        "mae_s": 0.5686124178024575,
+        "rmse_s": 0.6615032278746049
+      },
+      {
+        "Circuit": "Shanghai",
+        "method": "persistence",
+        "n": 453,
+        "mae_s": 0.3329261011247748,
+        "rmse_s": 0.44345318597878564
+      },
+      {
+        "Circuit": "Silverstone",
+        "method": "model",
+        "n": 147,
+        "mae_s": 1.1244584071046164,
+        "rmse_s": 1.4094361895553764
+      },
+      {
+        "Circuit": "Silverstone",
+        "method": "persistence",
+        "n": 147,
+        "mae_s": 0.7593724234054523,
+        "rmse_s": 0.9445837192481639
+      },
+      {
+        "Circuit": "Spa-Francorchamps",
+        "method": "model",
+        "n": 322,
+        "mae_s": 1.0531687115332133,
+        "rmse_s": 1.6192569155249257
+      },
+      {
+        "Circuit": "Spa-Francorchamps",
+        "method": "persistence",
+        "n": 322,
+        "mae_s": 0.8362971884405903,
+        "rmse_s": 1.2201025132243464
+      },
+      {
+        "Circuit": "Spielberg",
+        "method": "model",
+        "n": 371,
+        "mae_s": 0.3389423145160672,
+        "rmse_s": 0.4482766240364096
+      },
+      {
+        "Circuit": "Spielberg",
+        "method": "persistence",
+        "n": 371,
+        "mae_s": 0.5660145767305476,
+        "rmse_s": 0.71401052816354
+      },
+      {
+        "Circuit": "Suzuka",
+        "method": "model",
+        "n": 447,
+        "mae_s": 0.7993934716781275,
+        "rmse_s": 0.9271420341235317
+      },
+      {
+        "Circuit": "Suzuka",
+        "method": "persistence",
+        "n": 447,
+        "mae_s": 0.2488454033382739,
+        "rmse_s": 0.3092355088319362
+      },
+      {
+        "Circuit": "São Paulo",
+        "method": "model",
+        "n": 463,
+        "mae_s": 0.25083736460872114,
+        "rmse_s": 0.37936830676301175
+      },
+      {
+        "Circuit": "São Paulo",
+        "method": "persistence",
+        "n": 463,
+        "mae_s": 0.5063845561105101,
+        "rmse_s": 0.6435417424788984
+      },
+      {
+        "Circuit": "Yas Island",
+        "method": "model",
+        "n": 360,
+        "mae_s": 0.24366040416620827,
+        "rmse_s": 0.3127066533511044
+      },
+      {
+        "Circuit": "Yas Island",
+        "method": "persistence",
+        "n": 360,
+        "mae_s": 0.34063152939363844,
+        "rmse_s": 0.4253874809383373
+      },
+      {
+        "Circuit": "Zandvoort",
+        "method": "model",
+        "n": 327,
+        "mae_s": 0.3689794405967776,
+        "rmse_s": 0.4892801513467339
+      },
+      {
+        "Circuit": "Zandvoort",
+        "method": "persistence",
+        "n": 327,
+        "mae_s": 0.46911224208438107,
+        "rmse_s": 0.578534588837559
+      }
+    ],
+    "by_compound": [
+      {
+        "compound_bucket": "HARD",
+        "method": "model",
+        "n": 4020,
+        "mae_s": 0.47403953470759613,
+        "rmse_s": 0.6464721657632175
+      },
+      {
+        "compound_bucket": "HARD",
+        "method": "persistence",
+        "n": 4020,
+        "mae_s": 0.4476097006451736,
+        "rmse_s": 0.6302285182883928
+      },
+      {
+        "compound_bucket": "INTERMEDIATE",
+        "method": "model",
+        "n": 398,
+        "mae_s": 1.1376819024833258,
+        "rmse_s": 1.5151955490503395
+      },
+      {
+        "compound_bucket": "INTERMEDIATE",
+        "method": "persistence",
+        "n": 398,
+        "mae_s": 1.3326055456580976,
+        "rmse_s": 1.8253909768562595
+      },
+      {
+        "compound_bucket": "MEDIUM",
+        "method": "model",
+        "n": 3813,
+        "mae_s": 0.394513633166115,
+        "rmse_s": 0.6147650968490188
+      },
+      {
+        "compound_bucket": "MEDIUM",
+        "method": "persistence",
+        "n": 3813,
+        "mae_s": 0.4979094164213743,
+        "rmse_s": 0.6712303186242483
+      },
+      {
+        "compound_bucket": "SOFT",
+        "method": "model",
+        "n": 799,
+        "mae_s": 0.31045382550225215,
+        "rmse_s": 0.40003853217879665
+      },
+      {
+        "compound_bucket": "SOFT",
+        "method": "persistence",
+        "n": 799,
+        "mae_s": 0.6106262176238755,
+        "rmse_s": 0.7546235220131805
+      }
+    ],
+    "by_tyre_age": [
+      {
+        "age_bucket": "0-5",
+        "method": "model",
+        "n": 187,
+        "mae_s": 0.47167100102865434,
+        "rmse_s": 0.6913042786712327
+      },
+      {
+        "age_bucket": "0-5",
+        "method": "persistence",
+        "n": 187,
+        "mae_s": 0.426442927788841,
+        "rmse_s": 0.6590345814989631
+      },
+      {
+        "age_bucket": "6-10",
+        "method": "model",
+        "n": 1025,
+        "mae_s": 0.47613300900387245,
+        "rmse_s": 0.7591676752697969
+      },
+      {
+        "age_bucket": "6-10",
+        "method": "persistence",
+        "n": 1025,
+        "mae_s": 0.42425627010511,
+        "rmse_s": 0.6737350953926994
+      },
+      {
+        "age_bucket": "11-20",
+        "method": "model",
+        "n": 3994,
+        "mae_s": 0.43685791548664493,
+        "rmse_s": 0.6624562375023684
+      },
+      {
+        "age_bucket": "11-20",
+        "method": "persistence",
+        "n": 3994,
+        "mae_s": 0.5017151841611424,
+        "rmse_s": 0.7512472636585112
+      },
+      {
+        "age_bucket": "21-35",
+        "method": "model",
+        "n": 3583,
+        "mae_s": 0.46329120871811086,
+        "rmse_s": 0.6708298146963337
+      },
+      {
+        "age_bucket": "21-35",
+        "method": "persistence",
+        "n": 3583,
+        "mae_s": 0.5824998974322717,
+        "rmse_s": 0.7856796790993066
+      },
+      {
+        "age_bucket": "36+",
+        "method": "model",
+        "n": 241,
+        "mae_s": 0.5383721570108608,
+        "rmse_s": 0.6981517176502262
+      },
+      {
+        "age_bucket": "36+",
+        "method": "persistence",
+        "n": 241,
+        "mae_s": 0.4590534193693547,
+        "rmse_s": 0.588433506191025
+      }
+    ]
+  },
+  "historical_degradation": {
+    "evaluation_year": 2025,
+    "training": {
+      "windows": 35897,
+      "events": 56,
+      "stints": 2734,
+      "training_years": [
+        2022,
+        2023,
+        2024
+      ],
+      "fit_cutoff": {
+        "year": 2024,
+        "round": 12
+      },
+      "features": [
+        "Circuit",
+        "Compound",
+        "rain_state",
+        "age_bin",
+        "temperature_bin"
+      ],
+      "driver_specific": false,
+      "team_specific": false,
+      "window_laps": 3
+    },
+    "evaluation_status": "retrospective_previously_consulted_not_untouched",
+    "target": "adjusted_pace_change_over_three_clean_laps_not_physical_wear",
+    "eligible_windows": 952,
+    "supported_windows": 952,
+    "availability": 1.0,
+    "global_training_slope_s_per_lap": 0.05856296743256214,
+    "by_group": [
+      {
+        "attribute": "Circuit",
+        "value": "Austin",
+        "n": 39,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.10915751746073689,
+            "rmse_s_per_lap": 0.1297226255625776
+          },
+          "flat": {
+            "mae_s_per_lap": 0.12256842540467254,
+            "rmse_s_per_lap": 0.15262331420465827
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.10863790126133545,
+            "rmse_s_per_lap": 0.12926180446008567
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Baku",
+        "n": 30,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.09886134396422434,
+            "rmse_s_per_lap": 0.16077132430335972
+          },
+          "flat": {
+            "mae_s_per_lap": 0.09402215654845411,
+            "rmse_s_per_lap": 0.16779088094834943
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.10079836036185587,
+            "rmse_s_per_lap": 0.1615448544387751
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Barcelona",
+        "n": 43,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.11992707842608129,
+            "rmse_s_per_lap": 0.1522471722275886
+          },
+          "flat": {
+            "mae_s_per_lap": 0.13619117352566565,
+            "rmse_s_per_lap": 0.1758610012154022
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.12194156413007354,
+            "rmse_s_per_lap": 0.1559670852586177
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Budapest",
+        "n": 59,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.13734942799634414,
+            "rmse_s_per_lap": 0.17538933687251693
+          },
+          "flat": {
+            "mae_s_per_lap": 0.13964291964943643,
+            "rmse_s_per_lap": 0.17267027013181166
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.13711614357416474,
+            "rmse_s_per_lap": 0.17560984756595818
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Imola",
+        "n": 42,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.07720180885930354,
+            "rmse_s_per_lap": 0.09066625828591533
+          },
+          "flat": {
+            "mae_s_per_lap": 0.08720376121463069,
+            "rmse_s_per_lap": 0.10685590303341906
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.078643957731433,
+            "rmse_s_per_lap": 0.09225453948160797
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Jeddah",
+        "n": 39,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.0975045380696644,
+            "rmse_s_per_lap": 0.11854854928668009
+          },
+          "flat": {
+            "mae_s_per_lap": 0.102442679301375,
+            "rmse_s_per_lap": 0.12737125993516643
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.09412570949778457,
+            "rmse_s_per_lap": 0.1225128689877337
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Las Vegas",
+        "n": 34,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.08811480400496283,
+            "rmse_s_per_lap": 0.11020702466607822
+          },
+          "flat": {
+            "mae_s_per_lap": 0.08114766490835455,
+            "rmse_s_per_lap": 0.10075911067399543
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.08858721474175654,
+            "rmse_s_per_lap": 0.11236805977204885
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Lusail",
+        "n": 41,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.11076795804181663,
+            "rmse_s_per_lap": 0.146173980862806
+          },
+          "flat": {
+            "mae_s_per_lap": 0.10515312996887761,
+            "rmse_s_per_lap": 0.14079610202639609
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.11192318307669034,
+            "rmse_s_per_lap": 0.14755010273386493
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Marina Bay",
+        "n": 45,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.13296722469628514,
+            "rmse_s_per_lap": 0.2078536649647777
+          },
+          "flat": {
+            "mae_s_per_lap": 0.16315290164746696,
+            "rmse_s_per_lap": 0.2215806749359215
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.1328587364844518,
+            "rmse_s_per_lap": 0.2092631660997783
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Melbourne",
+        "n": 18,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.4422958818806266,
+            "rmse_s_per_lap": 0.5931569094679121
+          },
+          "flat": {
+            "mae_s_per_lap": 0.4157011444674486,
+            "rmse_s_per_lap": 0.5731262243514528
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.45474312275582346,
+            "rmse_s_per_lap": 0.6112918757295992
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Mexico City",
+        "n": 55,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.092141199825772,
+            "rmse_s_per_lap": 0.11291490280861652
+          },
+          "flat": {
+            "mae_s_per_lap": 0.10855856933546272,
+            "rmse_s_per_lap": 0.13558594310729669
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.09550783615726754,
+            "rmse_s_per_lap": 0.11747253085654048
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Miami",
+        "n": 21,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.10124004447388228,
+            "rmse_s_per_lap": 0.1151726542808078
+          },
+          "flat": {
+            "mae_s_per_lap": 0.1178341959972403,
+            "rmse_s_per_lap": 0.13149244346363018
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.08560340699107964,
+            "rmse_s_per_lap": 0.1012703504599637
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Monaco",
+        "n": 50,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.26273119682053564,
+            "rmse_s_per_lap": 0.37554741530958163
+          },
+          "flat": {
+            "mae_s_per_lap": 0.254321304347826,
+            "rmse_s_per_lap": 0.36185982258597466
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.24833610681654458,
+            "rmse_s_per_lap": 0.36208335469681086
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Montréal",
+        "n": 47,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.09986085393883026,
+            "rmse_s_per_lap": 0.1316522808467015
+          },
+          "flat": {
+            "mae_s_per_lap": 0.10062780824633348,
+            "rmse_s_per_lap": 0.12078365675282106
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.0929234589379165,
+            "rmse_s_per_lap": 0.12057875329620181
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Monza",
+        "n": 41,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.061584365754833316,
+            "rmse_s_per_lap": 0.09339978378940306
+          },
+          "flat": {
+            "mae_s_per_lap": 0.06448477430575787,
+            "rmse_s_per_lap": 0.09035412066770941
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.06066838029637185,
+            "rmse_s_per_lap": 0.09330138180179769
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Sakhir",
+        "n": 37,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.09258527962517824,
+            "rmse_s_per_lap": 0.1302651815035463
+          },
+          "flat": {
+            "mae_s_per_lap": 0.12911801514580426,
+            "rmse_s_per_lap": 0.166992823774998
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.10531003629189026,
+            "rmse_s_per_lap": 0.13867484532841243
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Shanghai",
+        "n": 42,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.1169917319914233,
+            "rmse_s_per_lap": 0.15123893159991475
+          },
+          "flat": {
+            "mae_s_per_lap": 0.11570410628019372,
+            "rmse_s_per_lap": 0.15328618030406002
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.11777534421272172,
+            "rmse_s_per_lap": 0.1516903812638236
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Silverstone",
+        "n": 18,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.19192609818221362,
+            "rmse_s_per_lap": 0.23143304721563832
+          },
+          "flat": {
+            "mae_s_per_lap": 0.20602748625687184,
+            "rmse_s_per_lap": 0.2384483684843541
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.2242751814924575,
+            "rmse_s_per_lap": 0.26346685011666354
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Spa-Francorchamps",
+        "n": 32,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.21760035689167073,
+            "rmse_s_per_lap": 0.3651714329727373
+          },
+          "flat": {
+            "mae_s_per_lap": 0.21873539402173936,
+            "rmse_s_per_lap": 0.36016692299071534
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.21384329891820078,
+            "rmse_s_per_lap": 0.3558518875083772
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Spielberg",
+        "n": 46,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.12111571564846856,
+            "rmse_s_per_lap": 0.1625366603739436
+          },
+          "flat": {
+            "mae_s_per_lap": 0.14383908317580368,
+            "rmse_s_per_lap": 0.18343504594110766
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.12381615877940687,
+            "rmse_s_per_lap": 0.1645611535355816
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Suzuka",
+        "n": 44,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.0557337161897052,
+            "rmse_s_per_lap": 0.07669928017633067
+          },
+          "flat": {
+            "mae_s_per_lap": 0.05635129487812976,
+            "rmse_s_per_lap": 0.0744091957925651
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.05550160520910929,
+            "rmse_s_per_lap": 0.0779375502823071
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "São Paulo",
+        "n": 50,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.06443772853334127,
+            "rmse_s_per_lap": 0.0875531234482935
+          },
+          "flat": {
+            "mae_s_per_lap": 0.08809025634057974,
+            "rmse_s_per_lap": 0.11239620003673162
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.06348057376151464,
+            "rmse_s_per_lap": 0.08607375036116503
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Yas Island",
+        "n": 41,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.07654972730500739,
+            "rmse_s_per_lap": 0.09105609563680447
+          },
+          "flat": {
+            "mae_s_per_lap": 0.07902894132202185,
+            "rmse_s_per_lap": 0.10522798178565348
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.07639920694653458,
+            "rmse_s_per_lap": 0.09103249295894741
+          }
+        }
+      },
+      {
+        "attribute": "Circuit",
+        "value": "Zandvoort",
+        "n": 38,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.10006776922536478,
+            "rmse_s_per_lap": 0.12896672607951745
+          },
+          "flat": {
+            "mae_s_per_lap": 0.11527006311169406,
+            "rmse_s_per_lap": 0.14339248383111264
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.10163157894736803,
+            "rmse_s_per_lap": 0.12928531744313873
+          }
+        }
+      },
+      {
+        "attribute": "Compound",
+        "value": "HARD",
+        "n": 420,
+        "n_gps": 16,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.11851385720886853,
+            "rmse_s_per_lap": 0.17875184545624156
+          },
+          "flat": {
+            "mae_s_per_lap": 0.1225564894030434,
+            "rmse_s_per_lap": 0.1804925089838661
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.11662954168326754,
+            "rmse_s_per_lap": 0.17613927955733197
+          }
+        }
+      },
+      {
+        "attribute": "Compound",
+        "value": "INTERMEDIATE",
+        "n": 36,
+        "n_gps": 3,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.36336491321672926,
+            "rmse_s_per_lap": 0.49329576416475207
+          },
+          "flat": {
+            "mae_s_per_lap": 0.35734617686196574,
+            "rmse_s_per_lap": 0.48431773192127636
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.3801206641968511,
+            "rmse_s_per_lap": 0.5049527641757133
+          }
+        }
+      },
+      {
+        "attribute": "Compound",
+        "value": "MEDIUM",
+        "n": 409,
+        "n_gps": 23,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.10374017918247991,
+            "rmse_s_per_lap": 0.15740044205377943
+          },
+          "flat": {
+            "mae_s_per_lap": 0.11225972232303116,
+            "rmse_s_per_lap": 0.1619314080130319
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.10283414296058999,
+            "rmse_s_per_lap": 0.1564564835552315
+          }
+        }
+      },
+      {
+        "attribute": "Compound",
+        "value": "SOFT",
+        "n": 87,
+        "n_gps": 5,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.09444539742162508,
+            "rmse_s_per_lap": 0.11951834576883819
+          },
+          "flat": {
+            "mae_s_per_lap": 0.1264007426693615,
+            "rmse_s_per_lap": 0.15814588862758452
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.1029452371255207,
+            "rmse_s_per_lap": 0.12900427161114916
+          }
+        }
+      },
+      {
+        "attribute": "age_bin",
+        "value": "0-10",
+        "n": 344,
+        "n_gps": 24,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.14410274030728032,
+            "rmse_s_per_lap": 0.23657705175320692
+          },
+          "flat": {
+            "mae_s_per_lap": 0.1469651616550184,
+            "rmse_s_per_lap": 0.23485239291711982
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.1429942061179952,
+            "rmse_s_per_lap": 0.23557133744995107
+          }
+        }
+      },
+      {
+        "attribute": "age_bin",
+        "value": "11-20",
+        "n": 382,
+        "n_gps": 24,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.10428727881835777,
+            "rmse_s_per_lap": 0.1463616682405687
+          },
+          "flat": {
+            "mae_s_per_lap": 0.11109151269946373,
+            "rmse_s_per_lap": 0.15160227794035205
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.10109381000381555,
+            "rmse_s_per_lap": 0.14230317379237198
+          }
+        }
+      },
+      {
+        "attribute": "age_bin",
+        "value": "21-30",
+        "n": 193,
+        "n_gps": 24,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.1056501575077007,
+            "rmse_s_per_lap": 0.1670734737073325
+          },
+          "flat": {
+            "mae_s_per_lap": 0.12634284653237257,
+            "rmse_s_per_lap": 0.18293472537465374
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.11501509052497502,
+            "rmse_s_per_lap": 0.17799697896912495
+          }
+        }
+      },
+      {
+        "attribute": "age_bin",
+        "value": "31+",
+        "n": 33,
+        "n_gps": 7,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.11223867247089034,
+            "rmse_s_per_lap": 0.14896048478274915
+          },
+          "flat": {
+            "mae_s_per_lap": 0.11733745810284253,
+            "rmse_s_per_lap": 0.15720466380945197
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.1114665673179559,
+            "rmse_s_per_lap": 0.14863627487849748
+          }
+        }
+      },
+      {
+        "attribute": "rain_state",
+        "value": "observed_no_rain",
+        "n": 946,
+        "n_gps": 24,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.11815337476229286,
+            "rmse_s_per_lap": 0.18646475027955337
+          },
+          "flat": {
+            "mae_s_per_lap": 0.12721241609442901,
+            "rmse_s_per_lap": 0.19194979160813097
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.11921545262740728,
+            "rmse_s_per_lap": 0.18816662419698366
+          }
+        }
+      },
+      {
+        "attribute": "rain_state",
+        "value": "observed_rain",
+        "n": 6,
+        "n_gps": 1,
+        "metrics": {
+          "historical": {
+            "mae_s_per_lap": 0.28839120661894496,
+            "rmse_s_per_lap": 0.33274725388605564
+          },
+          "flat": {
+            "mae_s_per_lap": 0.15105555555555525,
+            "rmse_s_per_lap": 0.16948093250114324
+          },
+          "training_constant": {
+            "mae_s_per_lap": 0.15105555555555522,
+            "rmse_s_per_lap": 0.1705906700370258
+          }
+        }
+      }
+    ],
+    "status": "evaluated",
+    "n_gps": 24,
+    "metrics": {
+      "historical": {
+        "mae_s_per_lap": 0.11922630227399444,
+        "rmse_s_per_lap": 0.18774394757837423
+      },
+      "flat": {
+        "mae_s_per_lap": 0.12736268798178907,
+        "rmse_s_per_lap": 0.1918164229896653
+      },
+      "training_constant": {
+        "mae_s_per_lap": 0.11941612554502164,
+        "rmse_s_per_lap": 0.1880609951701588
+      }
+    },
+    "mae_difference_bootstrap_by_gp": {
+      "flat": {
+        "mean_equal_gp_s_per_lap": -0.007354328399815355,
+        "ci95": [
+          -0.012831245226496844,
+          -0.002161365913779675
+        ],
+        "gp_wins": 18,
+        "gp_losses": 6,
+        "n_gps": 24,
+        "bootstrap_repetitions": 1000
+      },
+      "training_constant": {
+        "mean_equal_gp_s_per_lap": -0.0010722791486450281,
+        "ci95": [
+          -0.004886247874188399,
+          0.0023179931228086707
+        ],
+        "gp_wins": 12,
+        "gp_losses": 12,
+        "n_gps": 24,
+        "bootstrap_repetitions": 1000
+      }
+    },
+    "calibration_coverage_2025": [
+      {
+        "compound": "HARD",
+        "rain_state": "observed_no_rain",
+        "n": 420,
+        "n_gps": 16,
+        "band_available": true,
+        "n_with_band": 420,
+        "n_without_band": 0,
+        "coverage": 0.9619047619047619,
+        "width_s_per_lap": 0.7861035463220781
+      },
+      {
+        "compound": "INTERMEDIATE",
+        "rain_state": "observed_no_rain",
+        "n": 30,
+        "n_gps": 3,
+        "band_available": false,
+        "n_with_band": 0,
+        "n_without_band": 30,
+        "coverage": null,
+        "width_s_per_lap": null
+      },
+      {
+        "compound": "INTERMEDIATE",
+        "rain_state": "observed_rain",
+        "n": 6,
+        "n_gps": 1,
+        "band_available": false,
+        "n_with_band": 0,
+        "n_without_band": 6,
+        "coverage": null,
+        "width_s_per_lap": null
+      },
+      {
+        "compound": "MEDIUM",
+        "rain_state": "observed_no_rain",
+        "n": 409,
+        "n_gps": 23,
+        "band_available": true,
+        "n_with_band": 408,
+        "n_without_band": 1,
+        "coverage": 0.9705882352941176,
+        "width_s_per_lap": 0.7314978445985669
+      },
+      {
+        "compound": "SOFT",
+        "rain_state": "observed_no_rain",
+        "n": 87,
+        "n_gps": 5,
+        "band_available": true,
+        "n_with_band": 87,
+        "n_without_band": 0,
+        "coverage": 1.0,
+        "width_s_per_lap": 1.0065341499042106
+      }
+    ]
+  },
+  "pace_trajectory": {
+    "metrics": {
+      "grouping": "overall",
+      "group": "overall",
+      "n": 2352,
+      "n_gps": 24,
+      "mae_model_s_per_lap": 0.08985600185928201,
+      "mae_flat_s_per_lap": 0.09050311884954558,
+      "rmse_model_s_per_lap": 0.13053772869529925,
+      "rmse_flat_s_per_lap": 0.12470127064362621,
+      "bias_s_per_lap": -0.00855914473075846,
+      "direction_accuracy_nonflat": 0.7590132827324478,
+      "n_direction_cases": 2108,
+      "median_observed_slope_s_per_lap": 0.054292716723592344,
+      "mean_equal_gp_mae_model": 0.09903282315801598,
+      "mean_equal_gp_mae_flat": 0.09539466217423391,
+      "gp_wins_vs_flat": 16,
+      "warning": "Amostras sobrepostas, proxy de combustível, apenas voltas limpas: sem identificação causal da degradação."
+    },
+    "baselines": [
+      {
+        "reference": "flat",
+        "n_pairs": 2352,
+        "n_gps": 24,
+        "baseline_slope_s_per_lap": 0.0,
+        "model_mae_s_per_lap": 0.08985600185928201,
+        "baseline_mae_s_per_lap": 0.09050311884954558,
+        "model_rmse_s_per_lap": 0.13053772869529925,
+        "baseline_rmse_s_per_lap": 0.12470127064362621,
+        "mae_diff_s_per_lap": -0.0006471169902635608,
+        "ci95_low": -0.011833451256603919,
+        "ci95_high": 0.013994793304828246,
+        "wins": 16,
+        "n_direction": 2108,
+        "model_direction_accuracy": 0.7590132827324478,
+        "baseline_direction_accuracy": 0.0
+      },
+      {
+        "reference": "training_slope",
+        "n_pairs": 2352,
+        "n_gps": 24,
+        "baseline_slope_s_per_lap": 0.05743731390479686,
+        "model_mae_s_per_lap": 0.08985600185928201,
+        "baseline_mae_s_per_lap": 0.07502313136572783,
+        "model_rmse_s_per_lap": 0.13053772869529925,
+        "baseline_rmse_s_per_lap": 0.11480185869674538,
+        "mae_diff_s_per_lap": 0.014832870493554185,
+        "ci95_low": 0.006767447997324926,
+        "ci95_high": 0.02630978450609775,
+        "wins": 4,
+        "n_direction": 2108,
+        "model_direction_accuracy": 0.7590132827324478,
+        "baseline_direction_accuracy": 0.7851043643263758
+      }
+    ]
+  },
+  "pit_scenarios": {
+    "metrics": {
+      "n": 45,
+      "events": 14,
+      "by_horizon": [
+        {
+          "horizon": 5,
+          "n": 16,
+          "events": 14,
+          "selected": {
+            "n": 16,
+            "mae_s": 2.3861374743620587,
+            "rmse_s": 3.1286078339902668
+          },
+          "component_sum": {
+            "n": 16,
+            "mae_s": 2.4029840026795775,
+            "rmse_s": 3.4247524470226285
+          },
+          "direct": {
+            "n": 16,
+            "mae_s": 6.385093889047884,
+            "rmse_s": 11.685038676294221
+          },
+          "p95_selected_s": 6.230380148440702,
+          "p95_sum_s": 5.5745677319712
+        },
+        {
+          "horizon": 8,
+          "n": 15,
+          "events": 13,
+          "selected": {
+            "n": 15,
+            "mae_s": 4.722053127145985,
+            "rmse_s": 7.544535550992559
+          },
+          "component_sum": {
+            "n": 15,
+            "mae_s": 4.766670153504447,
+            "rmse_s": 8.241244711147845
+          },
+          "direct": {
+            "n": 15,
+            "mae_s": 10.01776373546157,
+            "rmse_s": 21.93264045394307
+          },
+          "p95_selected_s": 13.699623861737557,
+          "p95_sum_s": 13.547885013845551
+        },
+        {
+          "horizon": 10,
+          "n": 14,
+          "events": 12,
+          "selected": {
+            "n": 14,
+            "mae_s": 6.16244778982322,
+            "rmse_s": 11.342374101322001
+          },
+          "component_sum": {
+            "n": 14,
+            "mae_s": 6.191614911638331,
+            "rmse_s": 12.099926340348793
+          },
+          "direct": {
+            "n": 14,
+            "mae_s": 13.094259933465683,
+            "rmse_s": 29.865319609273193
+          },
+          "p95_selected_s": 20.653716571033012,
+          "p95_sum_s": 20.794339363895755
+        }
+      ],
+      "selected": {
+        "n": 45,
+        "mae_s": 4.339628123433507,
+        "rmse_s": 7.904293552558921
+      },
+      "component_sum": {
+        "n": 45,
+        "mae_s": 4.369564557963924,
+        "rmse_s": 8.506402332878018
+      },
+      "direct": {
+        "n": 45,
+        "mae_s": 9.683279940560206,
+        "rmse_s": 22.05416324324654
+      },
+      "baseline": {
+        "n": 45,
+        "mae_s": 4.1696206234211575,
+        "rmse_s": 7.906383750494562
+      },
+      "rmse_guard": "Models chosen on 2024 only, not a causal strategy comparison",
+      "bootstrap_by_race": {
+        "n_races": 14,
+        "mae_diff_s": 0.17000750001234968,
+        "ci95": [
+          -0.2760529856226356,
+          0.6420769493853962
+        ],
+        "races_model_wins": 6,
+        "races_model_loses": 7,
+        "B": 1000
+      },
+      "errors_gt30_selected": 1,
+      "errors_gt30_sum": 1,
+      "mean_bias_s": 0.9847211724859537,
+      "per_circuit": [
+        {
+          "Circuit": "Barcelona",
+          "method": "model",
+          "n": 3,
+          "mae_s": 1.9556730872533876,
+          "rmse_s": 1.9635152610620132
+        },
+        {
+          "Circuit": "Barcelona",
+          "method": "persistence",
+          "n": 3,
+          "mae_s": 1.0595023179509628,
+          "rmse_s": 1.0637317335834324
+        },
+        {
+          "Circuit": "Jeddah",
+          "method": "model",
+          "n": 3,
+          "mae_s": 4.953354003141423,
+          "rmse_s": 5.088906161030195
+        },
+        {
+          "Circuit": "Jeddah",
+          "method": "persistence",
+          "n": 3,
+          "mae_s": 6.137216353680344,
+          "rmse_s": 6.363644834773461
+        },
+        {
+          "Circuit": "Las Vegas",
+          "method": "model",
+          "n": 3,
+          "mae_s": 2.1654584992733894,
+          "rmse_s": 2.379980746227402
+        },
+        {
+          "Circuit": "Las Vegas",
+          "method": "persistence",
+          "n": 3,
+          "mae_s": 1.2039271527447302,
+          "rmse_s": 1.2673300881131602
+        },
+        {
+          "Circuit": "Lusail",
+          "method": "model",
+          "n": 3,
+          "mae_s": 0.5999156268281732,
+          "rmse_s": 0.6115974004752005
+        },
+        {
+          "Circuit": "Lusail",
+          "method": "persistence",
+          "n": 3,
+          "mae_s": 1.3938067969264882,
+          "rmse_s": 1.5594579259868453
+        },
+        {
+          "Circuit": "Marina Bay",
+          "method": "model",
+          "n": 3,
+          "mae_s": 4.853537942665336,
+          "rmse_s": 4.876434278202184
+        },
+        {
+          "Circuit": "Marina Bay",
+          "method": "persistence",
+          "n": 3,
+          "mae_s": 2.9742485086951924,
+          "rmse_s": 3.023802456110538
+        },
+        {
+          "Circuit": "Mexico City",
+          "method": "model",
+          "n": 3,
+          "mae_s": 1.9656166547861744,
+          "rmse_s": 2.012683771575398
+        },
+        {
+          "Circuit": "Mexico City",
+          "method": "persistence",
+          "n": 3,
+          "mae_s": 0.9566244048685917,
+          "rmse_s": 0.9854237279252968
+        },
+        {
+          "Circuit": "Monaco",
+          "method": "model",
+          "n": 6,
+          "mae_s": 2.2126248628892426,
+          "rmse_s": 2.59575478114475
+        },
+        {
+          "Circuit": "Monaco",
+          "method": "persistence",
+          "n": 6,
+          "mae_s": 2.3271784909654514,
+          "rmse_s": 2.5314630643133786
+        },
+        {
+          "Circuit": "Montréal",
+          "method": "model",
+          "n": 1,
+          "mae_s": 0.6783281196898656,
+          "rmse_s": 0.6783281196898656
+        },
+        {
+          "Circuit": "Montréal",
+          "method": "persistence",
+          "n": 1,
+          "mae_s": 0.24073840760019038,
+          "rmse_s": 0.24073840760019038
+        },
+        {
+          "Circuit": "Sakhir",
+          "method": "model",
+          "n": 2,
+          "mae_s": 3.500579444291617,
+          "rmse_s": 3.710968340133982
+        },
+        {
+          "Circuit": "Sakhir",
+          "method": "persistence",
+          "n": 2,
+          "mae_s": 4.750133768485114,
+          "rmse_s": 4.940809843393386
+        },
+        {
+          "Circuit": "Shanghai",
+          "method": "model",
+          "n": 3,
+          "mae_s": 5.420443398196464,
+          "rmse_s": 5.654749173013562
+        },
+        {
+          "Circuit": "Shanghai",
+          "method": "persistence",
+          "n": 3,
+          "mae_s": 5.787168273848844,
+          "rmse_s": 6.0360487247813355
+        },
+        {
+          "Circuit": "Spa-Francorchamps",
+          "method": "model",
+          "n": 3,
+          "mae_s": 23.754622918955572,
+          "rmse_s": 27.134529851678426
+        },
+        {
+          "Circuit": "Spa-Francorchamps",
+          "method": "persistence",
+          "n": 3,
+          "mae_s": 23.754622918955572,
+          "rmse_s": 27.134529851678426
+        },
+        {
+          "Circuit": "Spielberg",
+          "method": "model",
+          "n": 6,
+          "mae_s": 1.1115132563789512,
+          "rmse_s": 1.2732742971236812
+        },
+        {
+          "Circuit": "Spielberg",
+          "method": "persistence",
+          "n": 6,
+          "mae_s": 1.2308309806052478,
+          "rmse_s": 1.393564386243804
+        },
+        {
+          "Circuit": "Suzuka",
+          "method": "model",
+          "n": 3,
+          "mae_s": 8.496086182811382,
+          "rmse_s": 8.719434388984675
+        },
+        {
+          "Circuit": "Suzuka",
+          "method": "persistence",
+          "n": 3,
+          "mae_s": 8.443540046431375,
+          "rmse_s": 8.707946503975876
+        },
+        {
+          "Circuit": "Yas Island",
+          "method": "model",
+          "n": 3,
+          "mae_s": 1.7216082962972148,
+          "rmse_s": 1.7907022462230904
+        },
+        {
+          "Circuit": "Yas Island",
+          "method": "persistence",
+          "n": 3,
+          "mae_s": 0.4706316525503856,
+          "rmse_s": 0.5867565854789923
+        }
+      ],
+      "per_compound": [
+        {
+          "Compound": "HARD",
+          "method": "model",
+          "n": 31,
+          "mae_s": 3.2793541067374776,
+          "rmse_s": 4.192665274077202
+        },
+        {
+          "Compound": "HARD",
+          "method": "persistence",
+          "n": 31,
+          "mae_s": 3.116942701778438,
+          "rmse_s": 4.176768344900476
+        },
+        {
+          "Compound": "MEDIUM",
+          "method": "model",
+          "n": 14,
+          "mae_s": 6.687377731831857,
+          "rmse_s": 12.72391404378853
+        },
+        {
+          "Compound": "MEDIUM",
+          "method": "persistence",
+          "n": 14,
+          "mae_s": 6.5005503070586075,
+          "rmse_s": 12.739655390152993
+        }
+      ]
+    },
+    "coverage": [
+      {
+        "horizon": 5,
+        "n": 16,
+        "n_events": 14,
+        "n_with_band": 15,
+        "n_without_band": 1,
+        "band_availability_rate": 0.9375,
+        "margin_s": 13.71489096555381,
+        "coverage_2025": 1.0,
+        "coverage_denominator": "only_predictions_with_calibrated_context_band",
+        "average_coverage_by_race_2025": 1.0,
+        "policy": "selected_cumulative",
+        "scope": "all_valid_compounds_no_observed_rain"
+      },
+      {
+        "horizon": 8,
+        "n": 15,
+        "n_events": 13,
+        "n_with_band": 14,
+        "n_without_band": 1,
+        "band_availability_rate": 0.9333333333333333,
+        "margin_s": 13.60330718791308,
+        "coverage_2025": 1.0,
+        "coverage_denominator": "only_predictions_with_calibrated_context_band",
+        "average_coverage_by_race_2025": 1.0,
+        "policy": "selected_cumulative",
+        "scope": "all_valid_compounds_no_observed_rain"
+      },
+      {
+        "horizon": 10,
+        "n": 14,
+        "n_events": 12,
+        "n_with_band": 13,
+        "n_without_band": 1,
+        "band_availability_rate": 0.9285714285714286,
+        "margin_s": 15.226350743464426,
+        "coverage_2025": 1.0,
+        "coverage_denominator": "only_predictions_with_calibrated_context_band",
+        "average_coverage_by_race_2025": 1.0,
+        "policy": "selected_cumulative",
+        "scope": "all_valid_compounds_no_observed_rain"
+      }
+    ]
+  },
+  "causal_strategy_validation": false
+}

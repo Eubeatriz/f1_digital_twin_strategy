@@ -1,0 +1,88 @@
+name: "Requisito"
+description: "Registrar um Requisito Funcional ou Nao Funcional"
+title: "[REQ] "
+labels: ["requisito"]
+body:
+  - type: input
+    id: req_id
+    attributes:
+      label: "ID do Requisito"
+      description: "Formato: RF-MOD-001 (funcional) ou RNF-MOD-001 (nao funcional)"
+      placeholder: "RF-AUTH-001"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: "Tipo de Requisito"
+      options:
+        - Funcional (RF)
+        - Nao Funcional (RNF)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: "Categoria (apenas para RNF)"
+      description: "Selecione a categoria do requisito nao funcional"
+      options:
+        - N/A (Funcional)
+        - Performance
+        - Seguranca
+        - Usabilidade
+        - Confiabilidade
+        - Disponibilidade
+        - Manutenibilidade
+        - Portabilidade
+        - Escalabilidade
+
+  - type: textarea
+    id: descricao
+    attributes:
+      label: "Descricao do Requisito"
+      description: "Descreva o requisito de forma clara e mensuravel"
+      placeholder: "O sistema deve..."
+    validations:
+      required: true
+
+  - type: input
+    id: feature_ref
+    attributes:
+      label: "Feature/Caso de Uso Relacionado"
+      description: "IDs das features relacionadas"
+      placeholder: "FT001, FT002"
+
+  - type: input
+    id: origem_fluxo
+    attributes:
+      label: "Origem no Fluxo"
+      description: "Passo do fluxo que originou este requisito"
+      placeholder: "FP-3"
+
+  - type: textarea
+    id: criterio_verificacao
+    attributes:
+      label: "Criterio de Verificacao"
+      description: "Como verificar que este requisito foi atendido?"
+      placeholder: "Verificar que..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: metrica
+    attributes:
+      label: "Metrica (para RNF)"
+      description: "Metrica quantitativa para requisitos nao funcionais"
+      placeholder: "Tempo de resposta < 2s para 95% das requisicoes"
+
+  - type: dropdown
+    id: sprint
+    attributes:
+      label: "Sprint Alvo"
+      options:
+        - Sprint 1 (Setembro)
+        - Sprint 2 (Outubro)
+        - Sprint 3 (Novembro)
+        - Sprint 4 (Dezembro)

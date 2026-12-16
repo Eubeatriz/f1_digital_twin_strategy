@@ -1,0 +1,272 @@
+{
+ "run": {
+  "runId": "5ea3ff230741159a427f",
+  "trainingYears": [
+   2022,
+   2023,
+   2024
+  ],
+  "generatedAt": "2026-11-21T01:11:43+00:00",
+  "telemetry": false,
+  "engineSha": "1d2678c61dd10335",
+  "metrics": [
+   {
+    "method": "model",
+    "n": 9030,
+    "mae_s": 0.45523470836673263,
+    "rmse_s": 0.6789619811854943
+   },
+   {
+    "method": "persistence",
+    "n": 9030,
+    "mae_s": 0.5222798401397228,
+    "rmse_s": 0.7512113540666424
+   }
+  ],
+  "notes": [
+   "Execução local do notebook sem telemetria, sem ablação e sem modelos de setor."
+  ]
+ },
+ "gps": [
+  {
+   "id": "gp_01",
+   "round": 1,
+   "name": "GP 01 · Melbourne",
+   "circuit": "Melbourne",
+   "totalLaps": 57,
+   "decisionLap": 10,
+   "winner": "NOR",
+   "available": true
+  },
+  {
+   "id": "gp_02",
+   "round": 2,
+   "name": "GP 02 · Shanghai",
+   "circuit": "Shanghai",
+   "totalLaps": 56,
+   "decisionLap": 10,
+   "winner": "PIA",
+   "available": true
+  },
+  {
+   "id": "gp_03",
+   "round": 3,
+   "name": "GP 03 · Suzuka",
+   "circuit": "Suzuka",
+   "totalLaps": 53,
+   "decisionLap": 10,
+   "winner": "VER",
+   "available": true
+  },
+  {
+   "id": "gp_04",
+   "round": 4,
+   "name": "GP 04 · Sakhir",
+   "circuit": "Sakhir",
+   "totalLaps": 57,
+   "decisionLap": 10,
+   "winner": "PIA",
+   "available": true
+  },
+  {
+   "id": "gp_05",
+   "round": 5,
+   "name": "GP 05 · Jeddah",
+   "circuit": "Jeddah",
+   "totalLaps": 50,
+   "decisionLap": 10,
+   "winner": "PIA",
+   "available": true
+  },
+  {
+   "id": "gp_06",
+   "round": 6,
+   "name": "GP 06 · Miami",
+   "circuit": "Miami",
+   "totalLaps": 57,
+   "decisionLap": 27,
+   "winner": "PIA",
+   "available": true
+  },
+  {
+   "id": "gp_07",
+   "round": 7,
+   "name": "GP 07 · Imola",
+   "circuit": "Imola",
+   "totalLaps": 63,
+   "decisionLap": 10,
+   "winner": "VER",
+   "available": true
+  },
+  {
+   "id": "gp_08",
+   "round": 8,
+   "name": "GP 08 · Monaco",
+   "circuit": "Monaco",
+   "totalLaps": 78,
+   "decisionLap": 14,
+   "winner": "NOR",
+   "available": true
+  },
+  {
+   "id": "gp_09",
+   "round": 9,
+   "name": "GP 09 · Barcelona",
+   "circuit": "Barcelona",
+   "totalLaps": 66,
+   "decisionLap": 10,
+   "winner": "PIA",
+   "available": true
+  },
+  {
+   "id": "gp_10",
+   "round": 10,
+   "name": "GP 10 · Montréal",
+   "circuit": "Montréal",
+   "totalLaps": 70,
+   "decisionLap": 10,
+   "winner": "RUS",
+   "available": true
+  },
+  {
+   "id": "gp_11",
+   "round": 11,
+   "name": "GP 11 · Spielberg",
+   "circuit": "Spielberg",
+   "totalLaps": 70,
+   "decisionLap": 10,
+   "winner": "NOR",
+   "available": true
+  },
+  {
+   "id": "gp_12",
+   "round": 12,
+   "name": "GP 12 · Silverstone",
+   "circuit": "Silverstone",
+   "totalLaps": 52,
+   "decisionLap": 10,
+   "winner": "NOR",
+   "available": true
+  },
+  {
+   "id": "gp_13",
+   "round": 13,
+   "name": "GP 13 · Spa-Francorchamps",
+   "circuit": "Spa-Francorchamps",
+   "totalLaps": 44,
+   "decisionLap": 10,
+   "winner": "PIA",
+   "available": true
+  },
+  {
+   "id": "gp_14",
+   "round": 14,
+   "name": "GP 14 · Budapest",
+   "circuit": "Budapest",
+   "totalLaps": 70,
+   "decisionLap": 10,
+   "winner": "NOR",
+   "available": true
+  },
+  {
+   "id": "gp_15",
+   "round": 15,
+   "name": "GP 15 · Zandvoort",
+   "circuit": "Zandvoort",
+   "totalLaps": 72,
+   "decisionLap": 10,
+   "winner": "PIA",
+   "available": true
+  },
+  {
+   "id": "gp_16",
+   "round": 16,
+   "name": "GP 16 · Monza",
+   "circuit": "Monza",
+   "totalLaps": 53,
+   "decisionLap": 10,
+   "winner": "VER",
+   "available": true
+  },
+  {
+   "id": "gp_17",
+   "round": 17,
+   "name": "GP 17 · Baku",
+   "circuit": "Baku",
+   "totalLaps": 51,
+   "decisionLap": 10,
+   "winner": "VER",
+   "available": true
+  },
+  {
+   "id": "gp_18",
+   "round": 18,
+   "name": "GP 18 · Marina Bay",
+   "circuit": "Marina Bay",
+   "totalLaps": 62,
+   "decisionLap": 10,
+   "winner": "RUS",
+   "available": true
+  },
+  {
+   "id": "gp_19",
+   "round": 19,
+   "name": "GP 19 · Austin",
+   "circuit": "Austin",
+   "totalLaps": 56,
+   "decisionLap": 12,
+   "winner": "VER",
+   "available": true
+  },
+  {
+   "id": "gp_20",
+   "round": 20,
+   "name": "GP 20 · Mexico City",
+   "circuit": "Mexico City",
+   "totalLaps": 71,
+   "decisionLap": 10,
+   "winner": "NOR",
+   "available": true
+  },
+  {
+   "id": "gp_21",
+   "round": 21,
+   "name": "GP 21 · São Paulo",
+   "circuit": "São Paulo",
+   "totalLaps": 71,
+   "decisionLap": 11,
+   "winner": "NOR",
+   "available": true
+  },
+  {
+   "id": "gp_22",
+   "round": 22,
+   "name": "GP 22 · Las Vegas",
+   "circuit": "Las Vegas",
+   "totalLaps": 50,
+   "decisionLap": 10,
+   "winner": "VER",
+   "available": true
+  },
+  {
+   "id": "gp_23",
+   "round": 23,
+   "name": "GP 23 · Lusail",
+   "circuit": "Lusail",
+   "totalLaps": 57,
+   "decisionLap": 13,
+   "winner": "VER",
+   "available": true
+  },
+  {
+   "id": "gp_24",
+   "round": 24,
+   "name": "GP 24 · Yas Island",
+   "circuit": "Yas Island",
+   "totalLaps": 58,
+   "decisionLap": 10,
+   "winner": "VER",
+   "available": true
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: [main, develop, homolog]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  lint-docs:
+    name: Validar Documentacao
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verificar estrutura de docs
+        run: |
+          echo "=== Verificando estrutura de documentacao ==="
+          errors=0
+
+          # Verifica pastas obrigatorias
+          for dir in docs/epicos docs/features docs/requisitos; do
+            if [ ! -d "$dir" ]; then
+              echo "ERRO: Pasta '$dir' nao encontrada"
+              errors=$((errors + 1))
+            fi
+          done
+
+          # Verifica se ha pelo menos um epico
+          epico_count=$(find docs/epicos -name "EP*.md" 2>/dev/null | wc -l)
+          if [ "$epico_count" -eq 0 ]; then
+            echo "AVISO: Nenhum epico documentado em docs/epicos/"
+          fi
+
+          # Verifica se features tem frontmatter
+          for f in docs/features/FT*.md; do
+            [ -f "$f" ] || continue
+            if ! head -1 "$f" | grep -q "^---"; then
+              echo "ERRO: $f sem frontmatter YAML"
+              errors=$((errors + 1))
+            fi
+          done
+
+          # Verifica se requisitos tem tabela com IDs
+          for f in docs/requisitos/*-Funcionais.md docs/requisitos/*-Nao-Funcionais.md; do
+            [ -f "$f" ] || continue
+            if ! grep -q "^|.*RF\|^|.*RNF" "$f"; then
+              echo "AVISO: $f pode nao ter requisitos tabulados"
+            fi
+          done
+
+          if [ "$errors" -gt 0 ]; then
+            echo "FALHA: $errors erro(s) encontrado(s)"
+            exit 1
+          fi
+
+          echo "Documentacao OK"
+
+  python:
+    name: Testes Python
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            src/backend/requirements*.txt
+            src/fastf1_data/requirements.txt
+      - run: python -m pip install -r src/backend/requirements-dev.txt -r src/fastf1_data/requirements.txt
+      - run: python -m unittest discover -s tests
+      - run: python src/fastf1_data/data/extraction/race/get_race_data.py --help
+
+  frontend:
+    name: Verificar frontend
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: src/front
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.4.5'
+      - run: bun install --frozen-lockfile
+      - run: bun run lint
+      - run: bun run typecheck
+      - run: bun run test
+      - run: bun run build

@@ -1,0 +1,101 @@
+name: "Feature"
+description: "Criar uma nova Feature / Caso de Uso"
+title: "[FEATURE] "
+labels: ["feature"]
+body:
+  - type: input
+    id: feature_id
+    attributes:
+      label: "ID da Feature"
+      description: "Formato: FT001, FT002, etc."
+      placeholder: "FT001"
+    validations:
+      required: true
+
+  - type: input
+    id: epico_ref
+    attributes:
+      label: "Epico Relacionado"
+      description: "ID do epico pai (ex: EP001)"
+      placeholder: "EP001"
+    validations:
+      required: true
+
+  - type: textarea
+    id: descricao
+    attributes:
+      label: "Descricao"
+      description: "Descreva o caso de uso / feature"
+      placeholder: "Como [ator], eu quero [acao] para [beneficio]"
+    validations:
+      required: true
+
+  - type: textarea
+    id: atores
+    attributes:
+      label: "Atores"
+      description: "Liste os atores envolvidos"
+      value: |
+        | Ator | Tipo | Descricao |
+        |------|------|-----------|
+        | | Principal | |
+        | Sistema | Secundario | |
+
+  - type: textarea
+    id: pre_condicoes
+    attributes:
+      label: "Pre-condicoes"
+      value: |
+        - [ ] Condicao 1
+        - [ ] Condicao 2
+
+  - type: textarea
+    id: fluxo_principal
+    attributes:
+      label: "Fluxo Principal"
+      description: "Descreva os passos do fluxo principal"
+      value: |
+        | Passo | Ator | Acao | Referencias |
+        |-------|------|------|-------------|
+        | FP-1 | | | |
+        | FP-2 | | | |
+    validations:
+      required: true
+
+  - type: textarea
+    id: fluxos_alternativos
+    attributes:
+      label: "Fluxos Alternativos"
+      value: |
+        ### FA-1 - (titulo)
+        - Origem: FP-N
+        - Descricao: ...
+
+  - type: textarea
+    id: fluxos_excecao
+    attributes:
+      label: "Fluxos de Excecao"
+      value: |
+        ### FE-1 - (titulo)
+        - Origem: FP-N
+        - Mensagem: MSG-XXX-NNN
+        - Descricao: ...
+
+  - type: textarea
+    id: regras_negocio
+    attributes:
+      label: "Regras de Negocio Aplicadas"
+      value: |
+        | ID | Nome | Descricao | Origem no Fluxo |
+        |----|------|-----------|----------------|
+        | RN-XXX-001 | | | FP-N |
+
+  - type: dropdown
+    id: sprint
+    attributes:
+      label: "Sprint Alvo"
+      options:
+        - Sprint 1 (Setembro)
+        - Sprint 2 (Outubro)
+        - Sprint 3 (Novembro)
+        - Sprint 4 (Dezembro)

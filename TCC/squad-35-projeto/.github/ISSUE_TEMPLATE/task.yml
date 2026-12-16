@@ -1,0 +1,70 @@
+name: "Task"
+description: "Criar uma tarefa tecnica"
+title: "[TASK] "
+labels: ["task"]
+body:
+  - type: input
+    id: task_id
+    attributes:
+      label: "ID da Task"
+      description: "Formato: TSK-MOD-001"
+      placeholder: "TSK-INFRA-001"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: "Tipo de Tarefa"
+      options:
+        - Desenvolvimento
+        - Infraestrutura
+        - Configuracao
+        - Refatoracao
+        - Testes
+        - Documentacao
+        - Deploy
+        - Pesquisa/Spike
+    validations:
+      required: true
+
+  - type: textarea
+    id: descricao
+    attributes:
+      label: "Descricao da Tarefa"
+      description: "O que precisa ser feito?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: criterios_aceite
+    attributes:
+      label: "Criterios de Aceite"
+      description: "Quando esta tarefa sera considerada concluida?"
+      value: |
+        - [ ] Criterio 1
+        - [ ] Criterio 2
+    validations:
+      required: true
+
+  - type: input
+    id: feature_ref
+    attributes:
+      label: "Feature/Requisito Relacionado"
+      placeholder: "FT001 / RF-AUTH-001"
+
+  - type: input
+    id: estimativa
+    attributes:
+      label: "Estimativa (horas)"
+      placeholder: "4"
+
+  - type: dropdown
+    id: sprint
+    attributes:
+      label: "Sprint"
+      options:
+        - Sprint 1 (Setembro)
+        - Sprint 2 (Outubro)
+        - Sprint 3 (Novembro)
+        - Sprint 4 (Dezembro)

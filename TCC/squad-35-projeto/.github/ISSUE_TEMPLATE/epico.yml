@@ -1,0 +1,67 @@
+name: "Epico"
+description: "Criar um novo Epico do projeto"
+title: "[EPICO] "
+labels: ["epico"]
+body:
+  - type: input
+    id: epic_id
+    attributes:
+      label: "ID do Epico"
+      description: "Formato: EP001, EP002, etc."
+      placeholder: "EP001"
+    validations:
+      required: true
+
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: "Objetivo"
+      description: "Descreva o dominio e a responsabilidade deste epico"
+      placeholder: "Este epico cobre..."
+    validations:
+      required: true
+
+  - type: input
+    id: modulo
+    attributes:
+      label: "Modulo/Contexto"
+      description: "A qual modulo ou contexto do sistema este epico pertence"
+      placeholder: "modulo-autenticacao"
+    validations:
+      required: true
+
+  - type: textarea
+    id: funcionalidades
+    attributes:
+      label: "Funcionalidades Cobertas"
+      description: "Liste as features/casos de uso que este epico engloba"
+      value: |
+        - [ ] FT001 - (descreva)
+        - [ ] FT002 - (descreva)
+    validations:
+      required: true
+
+  - type: textarea
+    id: criterios
+    attributes:
+      label: "Criterios de Aceitacao"
+      description: "Quando este epico sera considerado concluido?"
+      value: |
+        - [ ] Criterio 1
+        - [ ] Criterio 2
+
+  - type: dropdown
+    id: sprint
+    attributes:
+      label: "Sprint Alvo"
+      options:
+        - Sprint 1 (Setembro)
+        - Sprint 2 (Outubro)
+        - Sprint 3 (Novembro)
+        - Sprint 4 (Dezembro)
+
+  - type: textarea
+    id: observacoes
+    attributes:
+      label: "Observacoes"
+      description: "Informacoes adicionais, restricoes, dependencias"
