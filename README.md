@@ -140,7 +140,7 @@ Para tornar os resultados mais fáceis de explorar, criamos uma aplicação web 
 
 | Integrante | GitHub |
 |---|---|
-| Beatriz de Oliveira Cruz | [@beatrizcruz04](https://github.com/beatrizcruz04) 
+| Beatriz de Oliveira Cruz | [@Eubeatriz](https://github.com/Eubeatriz) | 
 | Gabriel Lisboa | [@Glisboa-devU](https://github.com/Glisboa-devU) |
 | Larissa Santos da Silva | [@larissasantos03](https://github.com/larissasantos03) |
 | Leonardo Kenji Wada | [@Wadaleo](https://github.com/Wadaleo) |
